@@ -1,0 +1,5 @@
+vector-db
+*.test
+*.out
+/data/
+.DS_Store
